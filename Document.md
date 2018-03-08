@@ -1,6 +1,30 @@
 # Azure Function API
 ## /api/Index
 This is entry point of the web site. Index will return a hmtl to the browser. 
+## /api/courses
+Return course name and root folder of the course <br/>
+input: none <br/>
+output: array of course and root folder of the course
+[  <br/>
+   {  <br/>
+      "PartitionKey":".Net MCTS", <br/>
+      "RowKey":"mcts", <br/>
+      "Timestamp":"2018-02-10T21:48:17.8658369-05:00", <br/>
+      "ETag":"datetime'2018-02-11T02%3A48%3A17.8658369Z'" <br/>
+   },<br/>
+   {   <br/>
+      "PartitionKey":".Net Project",<br/>
+      "RowKey":"project",<br/>
+      "Timestamp":"2018-02-10T21:48:04.6205878-05:00",<br/>
+      "ETag":"datetime'2018-02-11T02%3A48%3A04.6205878Z'"<br/>
+   },<br/>
+   {  <br/>
+      "PartitionKey":"Developing Azure Solution",<br/>
+      "RowKey":"azuresolution",<br/>
+      "Timestamp":"2018-03-04T21:18:29.5588742-05:00",<br/>
+      "ETag":"datetime'2018-03-05T02%3A18%3A29.5588742Z'"<br/>
+   }<br/>
+]<br/>
 
 ## /api/Services/{folder}-{subfolder}-{subfolder}  
 Retrieve sub directories and files <br/>
@@ -22,13 +46,13 @@ Output: directories and files in JSON format. <br/>
       "LastModifiedDate":"", <br/>
       "Size":"19", <br/>
       "Path":"azuresolution-CoursePPT" <br/>
-   }, <br/>
-   {  <br/>
-      "Name":"LabFiles", <br/>
-      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/LabFiles", <br/>
-      "Type":"directory", <br/>
-      "LastModifiedDate":"", <br/>
-      "Size":"19", <br/>
-      "Path":"azuresolution-LabFiles" <br/>
-   } <br/>
+   }  <br/>
 ]<br/>
+
+## /api/GetFile/{path}/{file}
+Download file
+Input: path and file name. Path is in format folder-subfolder-subfolder structure.
+Output: download file content.
+
+## /api/GetUserEnrollment
+TBD
