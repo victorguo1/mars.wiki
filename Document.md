@@ -50,9 +50,9 @@ This is entry point of the web site. Index will return a hmtl to the browser.
 ]<br/>
 
 ## /api/GetFile/{path}/{file}
-**Description:** Download file
-**Input:** path and file name. Path is in format folder-subfolder-subfolder structure.
-**Output:** download file content.
+**Description:** Download file <br/>
+**Input:** path and file name. Path is in format folder-subfolder-subfolder structure.<br/>
+**Output:** download file content.<br/>
 
 ## /api/GetUserEnrollment
 TBD
