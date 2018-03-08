@@ -27,13 +27,13 @@ This is entry point of the web site. Index will return a hmtl to the browser.
 ]<br/>
 
 ## /api/Services/{folder}-{subfolder}-{subfolder}  
-**Description:**Retrieve sub directories and files <br/>
+**Description:** Retrieve sub directories and files <br/>
 **Input:** share folder path on Azure file share service. <br/>
 **Output:** directories and files in JSON format. <br/>
 [  
    {  <br/>
       "Name":"AzureSolution2018.txt", <br/>
-      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/AzureSolution2018.txt", <br/>
+      "Link":"https://xxxxxx.file.core.windows.net/azuresolution/AzureSolution2018.txt", <br/>
       "Type":"file", <br/>
       "LastModifiedDate":"", <br/>
       "Size":"19", <br/>
@@ -41,7 +41,7 @@ This is entry point of the web site. Index will return a hmtl to the browser.
    }, <br/>
    {   <br/>
       "Name":"CoursePPT", <br/>
-      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/CoursePPT", <br/>
+      "Link":"https://xxxxxx.file.core.windows.net/azuresolution/CoursePPT", <br/>
       "Type":"directory", <br/>
       "LastModifiedDate":"", <br/>
       "Size":"19", <br/>
@@ -50,7 +50,7 @@ This is entry point of the web site. Index will return a hmtl to the browser.
 ]<br/>
 
 ## /api/GetFile/{path}/{file}
-**Description:** Download file <br/>
+**Description:**  Download file <br/>
 **Input:** path and file name. Path is in format folder-subfolder-subfolder structure.<br/>
 **Output:** download file content.<br/>
 
