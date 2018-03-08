@@ -7,28 +7,28 @@ Retrieve sub directories and files <br/>
 Input: share folder path on Azure file share service. <br/>
 Output: directories and files in JSON format. <br/>
 [  
-   {  
-      "Name":"AzureSolution2018.txt",
-      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/AzureSolution2018.txt",
-      "Type":"file",
-      "LastModifiedDate":"",
-      "Size":"19",
-      "Path":"azuresolution"
-   },
-   {  
-      "Name":"CoursePPT",
-      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/CoursePPT",
-      "Type":"directory",
-      "LastModifiedDate":"",
-      "Size":"19",
-      "Path":"azuresolution-CoursePPT"
-   },
-   {  
-      "Name":"LabFiles",
-      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/LabFiles",
-      "Type":"directory",
-      "LastModifiedDate":"",
-      "Size":"19",
-      "Path":"azuresolution-LabFiles"
-   }
-]
+   {  <br/>
+      "Name":"AzureSolution2018.txt", <br/>
+      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/AzureSolution2018.txt", <br/>
+      "Type":"file", <br/>
+      "LastModifiedDate":"", <br/>
+      "Size":"19", <br/>
+      "Path":"azuresolution" <br/>
+   }, <br/>
+   {   <br/>
+      "Name":"CoursePPT", <br/>
+      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/CoursePPT", <br/>
+      "Type":"directory", <br/>
+      "LastModifiedDate":"", <br/>
+      "Size":"19", <br/>
+      "Path":"azuresolution-CoursePPT" <br/>
+   }, <br/>
+   {  <br/>
+      "Name":"LabFiles", <br/>
+      "Link":"https://marsdevsa.file.core.windows.net/azuresolution/LabFiles", <br/>
+      "Type":"directory", <br/>
+      "LastModifiedDate":"", <br/>
+      "Size":"19", <br/>
+      "Path":"azuresolution-LabFiles" <br/>
+   } <br/>
+]<br/>
