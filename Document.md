@@ -2,9 +2,9 @@
 ## /api/Index
 This is entry point of the web site. Index will return a hmtl to the browser. 
 ## /api/courses
-Return course name and root folder of the course <br/>
-input: none <br/>
-output: array of course and root folder of the course
+**Description:** Return course name and root folder of the course. <br/>
+**input:** none. <br/>
+**output:** array of course and root folder of the course. <br/>
 [  <br/>
    {  <br/>
       "PartitionKey":".Net MCTS", <br/>
@@ -27,9 +27,9 @@ output: array of course and root folder of the course
 ]<br/>
 
 ## /api/Services/{folder}-{subfolder}-{subfolder}  
-Retrieve sub directories and files <br/>
-Input: share folder path on Azure file share service. <br/>
-Output: directories and files in JSON format. <br/>
+**Description:**Retrieve sub directories and files <br/>
+**Input:** share folder path on Azure file share service. <br/>
+**Output:** directories and files in JSON format. <br/>
 [  
    {  <br/>
       "Name":"AzureSolution2018.txt", <br/>
@@ -50,9 +50,9 @@ Output: directories and files in JSON format. <br/>
 ]<br/>
 
 ## /api/GetFile/{path}/{file}
-Download file
-Input: path and file name. Path is in format folder-subfolder-subfolder structure.
-Output: download file content.
+**Description:** Download file
+**Input:** path and file name. Path is in format folder-subfolder-subfolder structure.
+**Output:** download file content.
 
 ## /api/GetUserEnrollment
 TBD
